@@ -1,3 +1,5 @@
+[English](README.md) · **Français**
+
 <h1 align="center"><strong>🐧 KFS — Kernel From Scratch</strong></h1>
 
 <p align="center">
@@ -75,10 +77,10 @@ make run
 
 ### Exemples de commandes du Shell
 - `clear` : Nettoie l'écran du terminal courant
-- `echo` : Affiche ce qui est donner en paramètre. L'option -n ne met pas de retour à la ligne.
-- `gdt` : Affiche la gdt.
+- `echo` : Affiche ce qui est donné en paramètre. L'option -n ne met pas de retour à la ligne.
+- `gdt` : Affiche la GDT.
 
-### Controls
+### Contrôles
 Touches         | Action                                          |
 ----------------|-------------------------------------------------|
 L-CTRL + TAB    | Changement de terminal virtuel                  |
@@ -108,7 +110,7 @@ src/
 │   └── linker.ld       # Définition de la structure de la mémoire
 └── kernel/
     ├── commands/   # Gestion de l'interpréteur de commandes
-    ├── inputs/     # Gestions du clavier et du curseur
+    ├── inputs/     # Gestion du clavier et du curseur
     ├── libs/       # Fonctions standards (Libc) et I/O
     ├── printk/     # Implémentation d'un printf bare-metal
     ├── terminal/   # Gestion des buffers de terminaux virtuels
